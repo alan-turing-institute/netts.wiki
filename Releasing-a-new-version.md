@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-1. Update the version number in `pyproject.toml` and `netts/version.py` to, let's say, `0.6.4`.
+1. Update the version number in `pyproject.toml` to, let's say, `0.6.4`.
 1. Check that all tests are passing on the `main` branch.
 
 ## Automated Release
